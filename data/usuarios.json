@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nome": "W",
+        "email":"mkw@gmail.com",
+        "senha": "odeiomeutrabalho"
+    },
+    {
+        "id": 2,
+        "nome": "R",
+        "email":"mkr@gmail.com",
+        "senha": "odeiomeutrabalho"
+    }
+]
